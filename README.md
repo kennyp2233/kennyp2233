@@ -18,7 +18,7 @@ A rental search site for Quito. I designed it, built it and launched it on my ow
 
 Built with Next.js. The code is private, but the site is live.
 
-### sri-api
+### [sri-api](https://github.com/kennyp2233/sri-api)
 
 An API that connects any application to Ecuador's electronic invoicing service (SRI). It builds the XML, signs it, sends it to the SRI and generates the invoice PDF.
 
